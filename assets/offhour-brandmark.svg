@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <defs>
+    <clipPath id="rightCircle">
+      <circle cx="410" cy="190" r="144"/>
+    </clipPath>
+  </defs>
+  <!-- Outer thick Deep Hour dark-navy pill -->
+  <rect x="0" y="0" width="600" height="380" rx="190" ry="190" fill="#061A4A"/>
+  <!-- Zone 4: Far-right bright Blue Hour cobalt lit crescent -->
+  <circle cx="410" cy="190" r="144" fill="#265CB8"/>
+  <!-- Zone 3: Center-right deep dark-navy moon shadow band -->
+  <g clip-path="url(#rightCircle)">
+    <circle cx="300" cy="190" r="144" fill="#082460"/>
+  </g>
+  <!-- Zone 1: Far-left bright light-silver sun body -->
+  <circle cx="190" cy="190" r="144" fill="#CAD6E6"/>
+  <!-- Zone 2: Center muted slate-blue vertical almond overlap lens -->
+  <g clip-path="url(#rightCircle)">
+    <circle cx="190" cy="190" r="144" fill="#496BA8"/>
+  </g>
+</svg>

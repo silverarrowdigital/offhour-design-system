@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offhour — Brand Design System & Visual Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Reusable Exact 4-Zone Vector Brandmark Symbol -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="oh-right-clip">
+        <circle cx="410" cy="190" r="144" />
+      </clipPath>
+    </defs>
+    <symbol id="oh-mark-color" viewBox="0 0 600 380">
+      <rect x="0" y="0" width="600" height="380" rx="190" ry="190" fill="#061A4A" />
+      <circle cx="410" cy="190" r="144" fill="#265CB8" />
+      <g clip-path="url(#oh-right-clip)">
+        <circle cx="300" cy="190" r="144" fill="#082460" />
+      </g>
+      <circle cx="190" cy="190" r="144" fill="#CAD6E6" />
+      <g clip-path="url(#oh-right-clip)">
+        <circle cx="190" cy="190" r="144" fill="#496BA8" />
+      </g>
+    </symbol>
+    <symbol id="oh-mark-mono" viewBox="0 0 600 380">
+      <rect x="20" y="20" width="560" height="340" rx="170" ry="170" fill="none" stroke="currentColor" stroke-width="34" />
+      <circle cx="190" cy="190" r="144" fill="currentColor" />
+      <g clip-path="url(#oh-right-clip)">
+        <circle cx="300" cy="190" r="144" fill="none" stroke="currentColor" stroke-width="18" />
+      </g>
+      <circle cx="410" cy="190" r="144" fill="none" stroke="currentColor" stroke-width="18" />
+    </symbol>
+  </svg>
+
+  <!-- STICKY NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Offhour home">
+        <svg viewBox="0 0 600 380"><use href="#oh-mark-color" /></svg>
+        <span>offhour</span>
+      </a>
+      <nav class="nav-links" aria-label="Design system sections">
+        <a href="#strategy">01 Strategy</a>
+        <a href="#identity">02 Identity</a>
+        <a href="#color">03 Color</a>
+        <a href="#typography">04 Type</a>
+        <a href="#packaging">05 Packaging</a>
+        <a href="#photography">06 Photo</a>
+        <a href="#textures">07 Textures</a>
+        <a href="#digital">08 Digital</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle Night Shift and Daylight theme">
+        <span class="toggle-pill" aria-hidden="true">
+          <span class="toggle-sun"></span>
+          <span class="toggle-moon"></span>
+        </span>
+        <span class="theme-toggle-label tabular" id="themeLabel">08:00 NIGHT</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 00 HERO -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img class="hero-img" src="./assets/hero-shift-monolith.jpg" alt="Offhour The Shift Monolith sliding-drawer packaging hero on dark basalt stone" />
+        <img class="hero-overlay-caustics" src="./assets/supp-cobalt-caustics-overlay.jpg" alt="" aria-hidden="true" />
+        <img class="hero-overlay-gobo" src="./assets/supp-daylight-slit-gobo.jpg" alt="" aria-hidden="true" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top-badge tabular">
+          <span class="hero-dot"></span>
+          Brand Design System · Shift Edition 1.0
+        </div>
+        <h1 class="hero-title">Bedtime starts when your shift ends.</h1>
+        <div class="hero-bottom">
+          <p class="hero-sub">
+            <strong>Goodnight at 08:00.</strong> A quiet, almost pharmaceutical sleep and circadian-wellness identity engineered for night-shift nurses, pilots, drivers, and ops crews who rest in daylight.
+          </p>
+          <div class="hero-actions">
+            <a href="#packaging" class="btn btn-primary">Explore The Shift Kit</a>
+            <a href="#textures" class="btn btn-hero-ghost">Layering Sandbox &amp; Assets</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-meta-bar">
+        <div class="container hero-meta-grid tabular">
+          <div class="meta-item"><span>Category</span><strong>Circadian Wellness</strong></div>
+          <div class="meta-item"><span>Palette Lock</span><strong>5 Core Tokens</strong></div>
+          <div class="meta-item"><span>Asset Library</span><strong>15 Raster + 6 SVG</strong></div>
+          <div class="meta-item"><span>Tone of Voice</span><strong>07:00 Charge Nurse</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 STRATEGY & VOICE -->
+    <section class="section" id="strategy">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">01 · Strategy &amp; Voice</span>
+            <h2 class="section-title">Their day isn’t broken. It’s shifted.</h2>
+          </div>
+          <p class="section-lead">
+            Most wellness brands assume a 9-to-5 sun cycle. Offhour respects the reality of rotating rosters with clinical calm, tactile restraint, and dry post-shift humour.
+          </p>
+        </div>
+
+        <div class="insight-banner">
+          <div class="insight-quote">
+            <span class="mono-label" style="color:rgba(195,203,211,0.65);">Brand Promise &amp; Positioning</span>
+            <blockquote>“Sun’s up. You’re off. Treat 08:00 with the same respect everyone else saves for midnight.”</blockquote>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <span class="status-pill live tabular">NURSES · 19:00–07:00</span>
+              <span class="status-pill" style="color:#ECEFF3;border-color:rgba(195,203,211,0.25);">AIRPORT &amp; LOGISTICS</span>
+              <span class="status-pill" style="color:#ECEFF3;border-color:rgba(195,203,211,0.25);">OPS &amp; DEVELOPERS</span>
+            </div>
+          </div>
+          <div class="insight-pillars">
+            <div class="pillar">
+              <strong>Calm Over Clinical Coldness</strong>
+              <p>Precision borrowed from Leica and Aesop—never hospital sterility or wellness mysticism.</p>
+            </div>
+            <div class="pillar">
+              <strong>Physical Ritual Meets Timing Logic</strong>
+              <p>Supplements and hardware anchored by a roster-aware app that calculates wind-down, not streaks.</p>
+            </div>
+            <div class="pillar">
+              <strong>Dry Handover Humour</strong>
+              <p>Sounds like the charge nurse signing off at 07:00: grounded, practical, brief, never perky.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Segment</th>
+                <th>Benchmark Brands</th>
+                <th>Their Visual Territory</th>
+                <th>Offhour Whitespace</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Sleep Tech &amp; Hardware</strong></td>
+                <td>Eight Sleep, Oura, Manta Sleep</td>
+                <td>Dark monochrome, electric blue, athletic optimization, travel ergonomics.</td>
+                <td>Drops bio-hacking aggression for calm post-shift restoration.</td>
+              </tr>
+              <tr>
+                <td><strong>Luxury Supplements</strong></td>
+                <td>Seed, Ritual, Heights, Moon Juice</td>
+                <td>Frosted glass, blind debossing, botanical/mystical tones or lavender clichés.</td>
+                <td>Pure industrial pharmaceutical restraint—foil silver, cobalt, basalt.</td>
+              </tr>
+              <tr>
+                <td><strong>Circadian Software</strong></td>
+                <td>Timeshifter, Arcashift, SleepSync</td>
+                <td>Peer-reviewed shift scheduling utilities with minimal physical presence.</td>
+                <td>Connects shift-aware timing directly to bedside-worthy hardware.</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Offhour</strong></td>
+                <td><em>System Reference 1.0</em></td>
+                <td><strong>Night Shift + Blue Hour + Foil + 08:00 Daylight</strong></td>
+                <td><strong>Only brand uniting clinical luxury with daytime-sleeper utility.</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="voice-grid">
+          <div class="voice-card">
+            <span class="badge badge-do">Do · Handover Headline</span>
+            <p class="voice-sample">“Goodnight at 08:00.”</p>
+            <p class="voice-dont-text">“Drift into dreamy restorative bliss!”</p>
+          </div>
+          <div class="voice-card">
+            <span class="badge badge-do">Do · App Notification</span>
+            <p class="voice-sample">“06:45 — Coffee’s done. Finish your chart.”</p>
+            <p class="voice-dont-text">“Oh no! Caffeine might ruin your sleep score!”</p>
+          </div>
+          <div class="voice-card">
+            <span class="badge badge-do">Do · Product Copy</span>
+            <p class="voice-sample">“One strip at handover. Curtains by eight.”</p>
+            <p class="voice-dont-text">“Supercharge your circadian harmony naturally.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 LOGO ARCHITECTURE -->
+    <section class="section" id="identity">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">02 · Identity Architecture</span>
+            <h2 class="section-title">One toggle. Separated for clarity.</h2>
+          </div>
+          <p class="section-lead">
+            The day/night toggle switch represents morning daylight getting switched off. Keeping the brandmark independent from the lowercase <code>offhour</code> wordmark guarantees legibility from app tiles to milled aluminum cases.
+          </p>
+        </div>
+
+        <div class="logo-anatomy-grid">
+          <div class="anatomy-stage">
+            <svg viewBox="0 0 600 380" style="width:min(280px, 75%);height:auto;filter:drop-shadow(0 24px 48px rgba(0,0,0,0.45));">
+              <use href="#oh-mark-color" />
+            </svg>
+            <div class="anatomy-zones">
+              <div class="zone-item"><span class="zone-dot" style="background:#CAD6E6;"></span><div><strong>01 · Sun Disc</strong><span>Daylight #CAD6E6 / #ECEFF3</span></div></div>
+              <div class="zone-item"><span class="zone-dot" style="background:#496BA8;"></span><div><strong>02 · Overlap Lens</strong><span>Muted Slate Transition</span></div></div>
+              <div class="zone-item"><span class="zone-dot" style="background:#082460;"></span><div><strong>03 · Moon Shadow</strong><span>Deep Hour #0E2A5C</span></div></div>
+              <div class="zone-item"><span class="zone-dot" style="background:#265CB8;"></span><div><strong>04 · Lit Crescent</strong><span>Blue Hour #1E4FB0</span></div></div>
+            </div>
+          </div>
+
+          <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:20px;">
+            <div>
+              <span class="mono-label">Architectural Decisions</span>
+              <h3 style="margin:10px 0 12px;font-size:1.5rem;font-weight:500;letter-spacing:-0.025em;">Why separated stacked lockup wins.</h3>
+              <p style="margin:0 0 14px;font-size:14px;color:var(--text-secondary);">
+                Placing the horizontal pill toggle inside the wordmark creates a weak letterform and fails at small packaging sizes. Separating it cleanly above the complete 7-letter <code>offhour</code> avoids a circular toggle-to-<code>o</code> stutter and gives both elements Swiss balance across boxes, jars, and pocket cases.
+              </p>
+              <p style="margin:0;font-size:14px;color:var(--text-secondary);">
+                The secondary double-bar <code>||</code> mark was removed permanently—it read as a “Pause” button, conflicting with Offhour’s core idea: <em>shifted, not paused</em>.
+              </p>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div class="pillar"><strong>Min. Print Size</strong><p class="tabular">10mm pill width / 8mm mono</p></div>
+              <div class="pillar"><strong>Clearspace Rule</strong><p class="tabular">1× cap-height on all sides</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Lockup Lab -->
+        <div class="lockup-lab">
+          <div class="lab-toolbar">
+            <div class="lab-group" id="lockupModeGroup">
+              <button class="seg-btn active" data-lockup="stacked" type="button">Stacked</button>
+              <button class="seg-btn" data-lockup="horizontal" type="button">Horizontal</button>
+              <button class="seg-btn" data-lockup="symbol" type="button">Symbol Only</button>
+              <button class="seg-btn" data-lockup="wordmark" type="button">Wordmark</button>
+            </div>
+            <div class="lab-group">
+              <span class="mono-label" style="margin-right:4px;">Surface</span>
+              <button class="swatch-dot-btn active" data-bg="#070B14" data-fg="#ECEFF3" style="background:#070B14;" title="Night Shift #070B14" type="button"></button>
+              <button class="swatch-dot-btn" data-bg="#0E2A5C" data-fg="#ECEFF3" style="background:#0E2A5C;" title="Deep Hour #0E2A5C" type="button"></button>
+              <button class="swatch-dot-btn" data-bg="#1E4FB0" data-fg="#ECEFF3" style="background:#1E4FB0;" title="Blue Hour #1E4FB0" type="button"></button>
+              <button class="swatch-dot-btn" data-bg="#C3CBD3" data-fg="#0E2A5C" style="background:#C3CBD3;" title="Foil #C3CBD3" type="button"></button>
+              <button class="swatch-dot-btn" data-bg="#ECEFF3" data-fg="#070B14" style="background:#ECEFF3;" title="Daylight #ECEFF3" type="button"></button>
+            </div>
+            <div class="lab-group">
+              <button class="seg-btn" id="gridToggleBtn" type="button">Show 1× Clearspace</button>
+            </div>
+          </div>
+          <div class="lockup-canvas" id="lockupCanvas">
+            <div class="lockup-box stacked" id="lockupBox" style="color:#ECEFF3;">
+              <span class="clearspace-tag">CLEARSPACE · 1X</span>
+              <svg id="labSymbol" viewBox="0 0 600 380"><use id="labSymbolUse" href="#oh-mark-color" /></svg>
+              <span class="lockup-word" id="labWord">offhour</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rules-grid">
+          <div class="rule-card">
+            <span class="badge badge-do">Do · System Standard</span>
+            <h4>Keep all 4 interior zones intact on primary touchpoints.</h4>
+            <p>Use the full 4-zone toggle mark on packaging, hero photography, OOH posters, and app tiles; use the hairline mono SVG for blind debossing and micro-print below 10mm.</p>
+          </div>
+          <div class="rule-card">
+            <span class="badge badge-dont">Don’t · Prohibited</span>
+            <h4>Never replace the “o” or pair with a pause icon.</h4>
+            <p>Avoid embedding the pill inside typography, inverting the sun/moon polarity, dropping the right cobalt crescent, or introducing secondary marks next to kit titles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 COLOR SYSTEM -->
+    <section class="section" id="color">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">03 · Color Tokens</span>
+            <h2 class="section-title">Five disciplined values. Zero sleep clichés.</h2>
+          </div>
+          <p class="section-lead">
+            No pastel lavender, no neon sleep-tech purple. Offhour translates the exact colour shift of pulling blackout drapes shut at 08:00 AM. Click any card button to copy tokens.
+          </p>
+        </div>
+
+        <div class="color-grid">
+          <article class="color-card">
+            <div class="color-swatch" style="background:#070B14;color:#ECEFF3;" data-copy="#070B14">
+              <span class="swatch-role">Primary Void</span>
+              <span class="swatch-wcag tabular">AAA · 17.8:1</span>
+            </div>
+            <div class="color-meta">
+              <h3 class="color-name">Night Shift</h3>
+              <div class="color-spec tabular">HEX #070B14<br />RGB 7, 11, 20<br />CMYK 88, 72, 48, 86<br />Basalt / Velvet / Dark UI</div>
+              <div class="color-actions">
+                <button class="copy-mini" data-copy="#070B14" type="button">Copy HEX</button>
+                <button class="copy-mini" data-copy="var(--night-shift)" type="button">CSS Var</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="color-card">
+            <div class="color-swatch" style="background:#0E2A5C;color:#ECEFF3;" data-copy="#0E2A5C">
+              <span class="swatch-role">Ink &amp; Depth</span>
+              <span class="swatch-wcag tabular">AAA · 12.1:1</span>
+            </div>
+            <div class="color-meta">
+              <h3 class="color-name">Deep Hour</h3>
+              <div class="color-spec tabular">HEX #0E2A5C<br />RGB 14, 42, 92<br />CMYK 98, 78, 28, 38<br />Single-Color Ink / Shadow</div>
+              <div class="color-actions">
+                <button class="copy-mini" data-copy="#0E2A5C" type="button">Copy HEX</button>
+                <button class="copy-mini" data-copy="var(--deep-hour)" type="button">CSS Var</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="color-card">
+            <div class="color-swatch" style="background:#1E4FB0;color:#ECEFF3;" data-copy="#1E4FB0">
+              <span class="swatch-role">Active Cobalt</span>
+              <span class="swatch-wcag tabular">AA · 6.4:1</span>
+            </div>
+            <div class="color-meta">
+              <h3 class="color-name">Blue Hour</h3>
+              <div class="color-spec tabular">HEX #1E4FB0<br />RGB 30, 79, 176<br />CMYK 92, 68, 0, 2<br />Anodized Cap / Crescent</div>
+              <div class="color-actions">
+                <button class="copy-mini" data-copy="#1E4FB0" type="button">Copy HEX</button>
+                <button class="copy-mini" data-copy="var(--blue-hour)" type="button">CSS Var</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="color-card">
+            <div class="color-swatch" style="background:#C3CBD3;color:#070B14;" data-copy="#C3CBD3">
+              <span class="swatch-role">Packaging Metal</span>
+              <span class="swatch-wcag tabular">AAA · 11.9:1</span>
+            </div>
+            <div class="color-meta">
+              <h3 class="color-name">Foil</h3>
+              <div class="color-spec tabular">HEX #C3CBD3<br />RGB 195, 203, 211<br />CMYK 22, 14, 11, 0<br />Bead-Blasted Silver / Box</div>
+              <div class="color-actions">
+                <button class="copy-mini" data-copy="#C3CBD3" type="button">Copy HEX</button>
+                <button class="copy-mini" data-copy="var(--foil)" type="button">CSS Var</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="color-card">
+            <div class="color-swatch" style="background:#ECEFF3;color:#070B14;" data-copy="#ECEFF3">
+              <span class="swatch-role">Light &amp; Copy</span>
+              <span class="swatch-wcag tabular">AAA · 17.8:1</span>
+            </div>
+            <div class="color-meta">
+              <h3 class="color-name">Daylight</h3>
+              <div class="color-spec tabular">HEX #ECEFF3<br />RGB 236, 239, 243<br />CMYK 6, 3, 2, 0<br />Text / 08:00 Light Slit</div>
+              <div class="color-actions">
+                <button class="copy-mini" data-copy="#ECEFF3" type="button">Copy HEX</button>
+                <button class="copy-mini" data-copy="var(--daylight)" type="button">CSS Var</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="ratio-bar-wrap">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <strong style="font-size:14px;font-weight:500;">Recommended Surface Proportion</strong>
+            <span class="mono-label tabular">Night-First Hierarchy · 60 / 15 / 15 / 7 / 3</span>
+          </div>
+          <div class="ratio-bar">
+            <div style="width:60%;background:#070B14;"></div>
+            <div style="width:15%;background:#0E2A5C;"></div>
+            <div style="width:15%;background:#C3CBD3;"></div>
+            <div style="width:7%;background:#ECEFF3;"></div>
+            <div style="width:3%;background:#1E4FB0;"></div>
+          </div>
+          <div class="ratio-legend tabular">
+            <span><i style="background:#070B14;border:1px solid var(--border-strong);"></i>Night Shift 60%</span>
+            <span><i style="background:#0E2A5C;"></i>Deep Hour 15%</span>
+            <span><i style="background:#C3CBD3;"></i>Foil 15%</span>
+            <span><i style="background:#ECEFF3;border:1px solid var(--border-strong);"></i>Daylight 7%</span>
+            <span><i style="background:#1E4FB0;"></i>Blue Hour 3% (surgical accent)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 TYPOGRAPHY -->
+    <section class="section" id="typography">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">04 · Typography</span>
+            <h2 class="section-title">Architectural clarity at 07:00.</h2>
+          </div>
+          <p class="section-lead">
+            Aeonik carries the current identity with cool neo-grotesque restraint, paired with IBM Plex Mono for shift times and clinical metadata. Explore live scaling and curated luxury alternatives below.
+          </p>
+        </div>
+
+        <div class="type-hero-grid">
+          <div class="type-glyph-card">
+            <div class="glyph-big">Aa</div>
+            <div>
+              <div style="font-size:1.35rem;font-weight:500;letter-spacing:-0.02em;margin-bottom:4px;">Aeonik / Inter Fallback</div>
+              <div class="mono-label tabular" style="color:#C3CBD3;">Medium · Regular · Light · Tabular 08:00</div>
+              <p style="margin:12px 0 0;font-size:12.5px;color:rgba(195,203,211,0.72);">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789 · : —</p>
+            </div>
+          </div>
+
+          <div class="type-playground">
+            <div class="type-controls">
+              <div class="slider-ctrl">
+                <label><span>Size</span><strong id="typeSizeVal" class="tabular">56px</strong></label>
+                <input id="typeSize" type="range" min="24" max="92" value="56" />
+              </div>
+              <div class="slider-ctrl">
+                <label><span>Weight</span><strong id="typeWeightVal" class="tabular">500</strong></label>
+                <input id="typeWeight" type="range" min="300" max="600" step="100" value="500" />
+              </div>
+              <div class="slider-ctrl">
+                <label><span>Tracking</span><strong id="typeTrackVal" class="tabular">-0.03em</strong></label>
+                <input id="typeTrack" type="range" min="-6" max="12" value="-3" />
+              </div>
+              <button class="seg-btn active" id="tabularToggle" type="button">Tabular Time</button>
+            </div>
+            <div class="type-output-wrap">
+              <textarea id="typeOutput" class="type-output tabular" rows="2" aria-label="Live typography tester">Goodnight at 08:00.</textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-fonts-grid">
+          <div class="alt-font-card">
+            <strong>Suisse Int’l</strong>
+            <span>Book / Regular · +10 Tracking</span>
+            <p>Sharper Swiss clinical heritage aligned with Rimowa and Aesop precision.</p>
+          </div>
+          <div class="alt-font-card">
+            <strong>PP Mori</strong>
+            <span>Light / Regular · +20 Tracking</span>
+            <p>Refined geometric bowls and symmetrical circular “o”s for a calmer wordmark.</p>
+          </div>
+          <div class="alt-font-card">
+            <strong>Neue Haas Grotesk</strong>
+            <span>Display 55 · +8 Tracking</span>
+            <p>Timeless architectural authority for print boxes and large-scale OOH headlines.</p>
+          </div>
+          <div class="alt-font-card">
+            <strong>Lineto Brown</strong>
+            <span>Regular · +25 Tracking</span>
+            <p>Pure mathematical circles mirroring the geometry of the day/night pill mark.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table>
+            <thead>
+              <tr><th>Style Token</th><th>Size / Line</th><th>Weight / Track</th><th>Usage</th></tr>
+            </thead>
+            <tbody class="tabular">
+              <tr><td><strong>Display XL</strong></td><td>clamp(44px, 6.8vw, 98px) / 0.96</td><td>500 / -0.045em</td><td>Hero cover, transit OOH headlines</td></tr>
+              <tr><td><strong>Heading L</strong></td><td>clamp(32px, 4vw, 52px) / 1.04</td><td>500 / -0.035em</td><td>Section openers, campaign posters</td></tr>
+              <tr><td><strong>Product Title</strong></td><td>18–22px / 1.25</td><td>500 / -0.02em</td><td>SKU cards, app shift headers</td></tr>
+              <tr><td><strong>Body UI</strong></td><td>14–16px / 1.6</td><td>400 / -0.005em</td><td>Descriptions, handover guidance</td></tr>
+              <tr><td><strong>Mono Meta</strong></td><td>10.5–12px / 1.4</td><td>IBM Plex Mono / +0.12em</td><td>Shift times, hex tokens, packaging specs</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 PACKAGING & STUDIO -->
+    <section class="section" id="packaging">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">05 · Packaging System</span>
+            <h2 class="section-title">The Shift Monolith &amp; three vessels.</h2>
+          </div>
+          <p class="section-lead">
+            Collector-grade industrial hardware replacing disposable cartons and zip pouches. Click any vessel to inspect high-resolution finishes, debossing depth, and material specs.
+          </p>
+        </div>
+
+        <figure class="pack-hero-card js-lightbox" data-src="./assets/hero-shift-monolith.jpg" data-title="The Shift Monolith — Master Hero" data-meta="Bead-blasted Foil #C3CBD3 sleeve · Velvet-flocked Night Shift tray · Cobalt detent">
+          <img src="./assets/hero-shift-monolith.jpg" alt="Offhour The Shift Monolith sliding-drawer kit hero photograph" />
+          <figcaption class="pack-hero-caption">
+            <div>
+              <span class="mono-label" style="color:rgba(236,239,243,0.72);">Flagship Kit · OH-KIT-01</span>
+              <h3 style="margin:4px 0 0;font-size:1.5rem;font-weight:500;">The Shift Monolith</h3>
+            </div>
+            <span class="mono-label" style="color:#C3CBD3;">Click to inspect 16:9 master ↗</span>
+          </figcaption>
+        </figure>
+
+        <div class="studio-trio">
+          <article class="sku-card js-lightbox" data-src="./assets/studio-sleep-gummies.jpg" data-title="Sleep Gummies — Studio Macro" data-meta="Heavyweight frosted glass cylinder · Machined anodized Blue Hour #1E4FB0 cap">
+            <div class="sku-img-wrap"><img src="./assets/studio-sleep-gummies.jpg" alt="Offhour Sleep Gummies frosted glass jar macro" /></div>
+            <div class="sku-body">
+              <span class="mono-label tabular">OH-01 · 30 Nights</span>
+              <h3>Sleep Gummies</h3>
+              <p>Thick-base acid-etched frosted glass cylinder with weighted chamfered cobalt metal cap and single-colour navy print.</p>
+            </div>
+          </article>
+
+          <article class="sku-card js-lightbox" data-src="./assets/studio-magnesium-strips.jpg" data-title="Magnesium Strips — Open Slide-Case" data-meta="Bead-blasted anodized aluminum · Translucent cobalt sublingual strips">
+            <div class="sku-img-wrap"><img src="./assets/studio-magnesium-strips.jpg" alt="Offhour Magnesium Strips open anodized aluminum pocket case" /></div>
+            <div class="sku-body">
+              <span class="mono-label tabular">OH-02 · Sublingual</span>
+              <h3>Magnesium Strips</h3>
+              <p>Milled bead-blasted Foil aluminum pocket case sliding open to reveal cobalt-tinted fast-dissolve strips in a matte navy tray.</p>
+            </div>
+          </article>
+
+          <article class="sku-card js-lightbox" data-src="./assets/studio-blackout-mask.jpg" data-title="Blackout Mask — Material Study" data-meta="Matte-obsidian 3D molded silk · Heat-bonded seamless perimeter">
+            <div class="sku-img-wrap"><img src="./assets/studio-blackout-mask.jpg" alt="Offhour Blackout Mask sculpted silk macro on basalt" /></div>
+            <div class="sku-body">
+              <span class="mono-label tabular">OH-03 · 100% Blackout</span>
+              <h3>Blackout Mask</h3>
+              <p>Sculpted matte-obsidian 3D silk ergonomic eye cups engineered for zero lash pressure during bright daylight sleep.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 PHOTOGRAPHY & UGC -->
+    <section class="section" id="photography">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">06 · Photography Direction</span>
+            <h2 class="section-title">08:00 daylight meets cobalt shadow.</h2>
+          </div>
+          <p class="section-lead">
+            Every photograph balances cool pale morning daylight against deep nocturnal shadow—never warm orange golden-hour clichés, never staged grins. Filter by category or open any frame in full-screen lightbox.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" id="photoFilters">
+            <button class="seg-btn active" data-filter="all" type="button">All (10)</button>
+            <button class="seg-btn" data-filter="studio" type="button">Studio (4)</button>
+            <button class="seg-btn" data-filter="environment" type="button">Environments &amp; OOH (3)</button>
+            <button class="seg-btn" data-filter="ugc" type="button">Human &amp; UGC (3)</button>
+          </div>
+          <span class="mono-label">Use ← / → arrows inside lightbox</span>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <article class="gal-item wide js-lightbox" data-cat="studio" data-src="./assets/hero-shift-monolith.jpg" data-title="The Shift Monolith — Master Studio Hero" data-meta="Studio · 16:9 · Raking 08:00 daylight &amp; cobalt caustics">
+            <div class="gal-thumb"><img src="./assets/hero-shift-monolith.jpg" alt="The Shift Monolith hero" /></div>
+            <div class="gal-meta"><div><strong>The Shift Monolith</strong><span>Studio · 16:9 Master</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item wide js-lightbox" data-cat="environment" data-src="./assets/env-ooh-transit-billboard.jpg" data-title="Transit Platform OOH Lightbox" data-meta="OOH Campaign · 07:15 AM underground metro · Goodnight at 08:00.">
+            <div class="gal-thumb"><img src="./assets/env-ooh-transit-billboard.jpg" alt="Offhour underground transit billboard campaign" /></div>
+            <div class="gal-meta"><div><strong>07:15 Transit OOH</strong><span>Environment · Campaign</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item js-lightbox" data-cat="ugc" data-src="./assets/ugc-nurse-handover.jpg" data-title="Nurse Post-Shift Handover (UGC)" data-meta="Human &amp; UGC · 3:4 · Candid 07:30 AM kitchen natural light">
+            <div class="gal-thumb"><img src="./assets/ugc-nurse-handover.jpg" alt="Night-shift nurse holding Offhour Sleep Gummies jar" /></div>
+            <div class="gal-meta"><div><strong>Post-Shift Nurse</strong><span>UGC · Natural Light</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item js-lightbox" data-cat="ugc" data-src="./assets/ugc-dev-desk-strips.jpg" data-title="Night-Ops Developer Desk (UGC)" data-meta="Human &amp; UGC · 3:4 · Sliding open Magnesium Strips at dawn">
+            <div class="gal-thumb"><img src="./assets/ugc-dev-desk-strips.jpg" alt="Developer sliding open Magnesium Strips case at dawn" /></div>
+            <div class="gal-meta"><div><strong>Dawn Ops Desk</strong><span>UGC · Real World</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item js-lightbox" data-cat="ugc" data-src="./assets/ugc-studio-hand-mask.jpg" data-title="Studio Hand Ritual Editorial" data-meta="Human &amp; UGC · 3:4 · Sculpted hands with Mask &amp; Sleep Gummies">
+            <div class="gal-thumb"><img src="./assets/ugc-studio-hand-mask.jpg" alt="Studio hands holding Blackout Mask and Sleep Gummies jar" /></div>
+            <div class="gal-meta"><div><strong>Hand Ritual Editorial</strong><span>Studio · Editorial</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item wide js-lightbox" data-cat="environment" data-src="./assets/env-0745-handover.jpg" data-title="07:45 AM Handover Threshold" data-meta="Environment · 16:9 · Closed Shift Monolith beside folded scrubs">
+            <div class="gal-thumb"><img src="./assets/env-0745-handover.jpg" alt="Shift Monolith on entryway bench beside navy scrubs" /></div>
+            <div class="gal-meta"><div><strong>07:45 Entryway Threshold</strong><span>Environment · 16:9</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item wide js-lightbox" data-cat="environment" data-src="./assets/env-0800-bedroom-sanctuary.jpg" data-title="08:00 AM Bedroom Sanctuary" data-meta="Environment · 16:9 · Blackout drapes with single daylight slit">
+            <div class="gal-thumb"><img src="./assets/env-0800-bedroom-sanctuary.jpg" alt="Dark brutalist bedroom nightstand with Offhour products" /></div>
+            <div class="gal-meta"><div><strong>08:00 Bedroom Sanctuary</strong><span>Environment · 16:9</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item js-lightbox" data-cat="studio" data-src="./assets/studio-sleep-gummies.jpg" data-title="Sleep Gummies Macro" data-meta="Studio · 3:4 · Acid-etched frosted glass &amp; cobalt cap">
+            <div class="gal-thumb"><img src="./assets/studio-sleep-gummies.jpg" alt="Sleep Gummies studio macro" /></div>
+            <div class="gal-meta"><div><strong>Sleep Gummies</strong><span>Studio · Macro</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item js-lightbox" data-cat="studio" data-src="./assets/studio-magnesium-strips.jpg" data-title="Magnesium Strips Macro" data-meta="Studio · 3:4 · Open anodized aluminum case">
+            <div class="gal-thumb"><img src="./assets/studio-magnesium-strips.jpg" alt="Magnesium Strips open aluminum case macro" /></div>
+            <div class="gal-meta"><div><strong>Magnesium Strips</strong><span>Studio · Macro</span></div><span class="mono-label">↗</span></div>
+          </article>
+
+          <article class="gal-item js-lightbox" data-cat="studio" data-src="./assets/studio-blackout-mask.jpg" data-title="Blackout Mask Macro" data-meta="Studio · 3:4 · 3D silk contours on basalt step">
+            <div class="gal-thumb"><img src="./assets/studio-blackout-mask.jpg" alt="Blackout Mask macro on basalt" /></div>
+            <div class="gal-meta"><div><strong>Blackout Mask</strong><span>Studio · Macro</span></div><span class="mono-label">↗</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 TEXTURES & INTERACTIVE LAYERING SANDBOX -->
+    <section class="section" id="textures">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">07 · Textures &amp; Layering Kit</span>
+            <h2 class="section-title">Tactile surfaces &amp; blendable light.</h2>
+          </div>
+          <p class="section-lead">
+            Reusable material plates and pure-black screen-blend overlays let any designer build new Behance slides, web banners, or posters in seconds. Test live compositing below.
+          </p>
+        </div>
+
+        <div class="tex-grid">
+          <article class="tex-card js-lightbox" data-src="./assets/tex-bead-blasted-foil.jpg" data-title="Texture — Bead-Blasted Foil" data-meta="Isotropic matte anodized aluminum / soft-touch board · #C3CBD3">
+            <img src="./assets/tex-bead-blasted-foil.jpg" alt="Bead-blasted silver-grey foil macro texture" />
+            <div class="tex-body"><h4>Bead-Blasted Foil</h4><p>Uniform mineral grain for rigid sleeves, pocket cases, and light UI surfaces.</p></div>
+          </article>
+          <article class="tex-card js-lightbox" data-src="./assets/tex-cobalt-frosted-glass.jpg" data-title="Texture — Cobalt Frosted Glass" data-meta="Acid-etched architectural glass refraction · #1E4FB0 → #070B14">
+            <img src="./assets/tex-cobalt-frosted-glass.jpg" alt="Cobalt backlit frosted glass macro texture" />
+            <div class="tex-body"><h4>Cobalt Frosted Glass</h4><p>Acid-etched gradient plate ideal for glassmorphic app cards and modal overlays.</p></div>
+          </article>
+          <article class="tex-card js-lightbox" data-src="./assets/tex-basalt-silk-velvet.jpg" data-title="Texture — Basalt, Silk &amp; Velvet" data-meta="Signature dark material triad · #070B14 &amp; #0E2A5C">
+            <img src="./assets/tex-basalt-silk-velvet.jpg" alt="Honed basalt, matte blackout silk, and navy velvet texture triptych" />
+            <div class="tex-body"><h4>Basalt, Silk &amp; Velvet</h4><p>The three dark tactile layers behind the monolith box, tray, and eye mask.</p></div>
+          </article>
+        </div>
+
+        <!-- Interactive Compositor Sandbox -->
+        <div class="sandbox">
+          <div class="sandbox-stage" id="sbStage">
+            <img class="sb-base" id="sbBaseImg" src="./assets/tex-basalt-silk-velvet.jpg" alt="Compositor base texture" />
+            <img class="sb-layer sb-caustics" id="sbCaustics" src="./assets/supp-cobalt-caustics-overlay.jpg" alt="" aria-hidden="true" />
+            <img class="sb-layer sb-gobo" id="sbGobo" src="./assets/supp-daylight-slit-gobo.jpg" alt="" aria-hidden="true" />
+            <img class="sb-layer sb-grid" id="sbGrid" src="./assets/offhour-grid-overlay.svg" alt="" aria-hidden="true" />
+            <div class="sb-watermark" id="sbWatermark">
+              <svg viewBox="0 0 600 380"><use href="#oh-mark-color" /></svg>
+              <span>offhour</span>
+            </div>
+          </div>
+
+          <div class="sandbox-panel">
+            <div>
+              <span class="ui-label">Interactive Layering Sandbox · Base Surface</span>
+              <div class="sb-base-grid" id="sbBaseBtns">
+                <button class="seg-btn active" data-base="./assets/tex-basalt-silk-velvet.jpg" type="button">Basalt</button>
+                <button class="seg-btn" data-base="./assets/tex-cobalt-frosted-glass.jpg" type="button">Glass</button>
+                <button class="seg-btn" data-base="./assets/tex-bead-blasted-foil.jpg" type="button">Foil</button>
+                <button class="seg-btn" data-base="./assets/hero-shift-monolith.jpg" type="button">Hero</button>
+                <button class="seg-btn" data-base="./assets/env-0745-handover.jpg" type="button">07:45</button>
+                <button class="seg-btn" data-base="solid" type="button">Solid</button>
+              </div>
+            </div>
+
+            <div class="sb-layer-row">
+              <div class="sb-layer-head">
+                <label><input type="checkbox" id="chkCaustics" checked /> Cobalt Caustics (Screen)</label>
+                <span id="valCaustics" class="tabular">65%</span>
+              </div>
+              <input type="range" id="rngCaustics" min="0" max="100" value="65" />
+            </div>
+
+            <div class="sb-layer-row">
+              <div class="sb-layer-head">
+                <label><input type="checkbox" id="chkGobo" checked /> 08:00 Daylight Gobo (Screen)</label>
+                <span id="valGobo" class="tabular">45%</span>
+              </div>
+              <input type="range" id="rngGobo" min="0" max="100" value="45" />
+            </div>
+
+            <div class="sb-layer-row">
+              <div class="sb-layer-head">
+                <label><input type="checkbox" id="chkGrid" checked /> Swiss Crosshair Grid SVG</label>
+                <span id="valGrid" class="tabular">50%</span>
+              </div>
+              <input type="range" id="rngGrid" min="0" max="100" value="50" />
+            </div>
+
+            <div class="sb-layer-row">
+              <div class="sb-layer-head">
+                <label><input type="checkbox" id="chkWatermark" checked /> Offhour Stacked Lockup</label>
+                <span id="valWatermark" class="tabular">85%</span>
+              </div>
+              <input type="range" id="rngWatermark" min="0" max="100" value="85" />
+            </div>
+          </div>
+        </div>
+
+        <span class="ui-label">Downloadable Brand Assets (SVGs &amp; Blend Plates)</span>
+        <div class="download-grid">
+          <a class="dl-card" href="./assets/offhour-brandmark.svg" download><div class="dl-info"><strong>Brandmark (4-Zone)</strong><span>SVG · Full Color</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/offhour-brandmark-mono-light.svg" download><div class="dl-info"><strong>Brandmark (Light)</strong><span>SVG · Dark Surfaces</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/offhour-brandmark-mono-dark.svg" download><div class="dl-info"><strong>Brandmark (Dark)</strong><span>SVG · Single Ink</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/offhour-lockup-stacked.svg" download><div class="dl-info"><strong>Stacked Lockup</strong><span>SVG · Primary</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/offhour-lockup-horizontal.svg" download><div class="dl-info"><strong>Horizontal Lockup</strong><span>SVG · Wide Header</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/offhour-grid-overlay.svg" download><div class="dl-info"><strong>Swiss Grid Overlay</strong><span>SVG · Transparent</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/supp-cobalt-caustics-overlay.jpg" download><div class="dl-info"><strong>Cobalt Caustics</strong><span>JPG · Screen Blend</span></div><span class="dl-icon">↓</span></a>
+          <a class="dl-card" href="./assets/supp-daylight-slit-gobo.jpg" download><div class="dl-info"><strong>08:00 Daylight Gobo</strong><span>JPG · Screen Blend</span></div><span class="dl-icon">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 DIGITAL UI & APP PROTOTYPE -->
+    <section class="section" id="digital">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">08 · Digital UI &amp; App Prototype</span>
+            <h2 class="section-title">Turn any roster into a wind-down.</h2>
+          </div>
+          <p class="section-lead">
+            The Offhour app translates physical ritual into quiet timing windows—built from the exact same 5 color tokens and calm handover language. Click a shift preset to recalculate the schedule.
+          </p>
+        </div>
+
+        <div class="ui-split">
+          <div class="ui-kit-box">
+            <div>
+              <span class="ui-label">Buttons &amp; Actions</span>
+              <div class="ui-row">
+                <button class="btn btn-primary" type="button" data-toast="Shift plan armed for 08:00.">Start Wind-Down</button>
+                <button class="btn btn-ghost" type="button" data-toast="Roster synced cleanly.">Sync Roster</button>
+                <button class="btn btn-ghost btn-sm" type="button" data-toast="DND mode queued.">08:00 DND</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="ui-label">Status Tokens</span>
+              <div class="ui-row">
+                <span class="status-pill live tabular">● NIGHT SHIFT ACTIVE</span>
+                <span class="status-pill tabular">06:30 CAFFEINE CUTOFF</span>
+                <span class="status-pill tabular">KIT OH-01</span>
+              </div>
+            </div>
+
+            <div>
+              <span class="ui-label">Interactive Control Card</span>
+              <div class="ui-glass-card">
+                <div>
+                  <strong style="display:block;font-size:14px;font-weight:500;">Daylight Shield Reminders</strong>
+                  <span style="font-size:12px;color:#C3CBD3;">Mute screens &amp; blue light 60m pre-sleep.</span>
+                </div>
+                <button class="mini-switch on" id="demoSwitch" type="button" aria-label="Toggle daylight shield reminders"></button>
+              </div>
+            </div>
+
+            <div>
+              <span class="ui-label">Design Token Summary</span>
+              <div class="pillar tabular" style="font-family:var(--font-mono);font-size:11px;line-height:1.8;">
+                radius-sm: 8px · radius-md: 14px · radius-lg: 20px<br />
+                border: 1px solid rgba(195, 203, 211, 0.14)<br />
+                backdrop: blur(18px) · transition: 0.35s ease-out
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Shift Planner Prototype -->
+          <div class="app-frame">
+            <div class="app-top">
+              <div class="app-greeting">
+                <h3 id="shiftHeading" class="tabular">Goodnight at 08:00.</h3>
+                <p id="shiftSub">ER Nurse · 19:00–07:00 handover · 7.5h daylight window</p>
+              </div>
+              <svg viewBox="0 0 600 380" style="width:44px;"><use href="#oh-mark-color" /></svg>
+            </div>
+
+            <div class="preset-tabs" id="shiftPresets">
+              <button class="preset-btn active" data-shift="nurse" type="button">ER Nurse · 19:00–07:00</button>
+              <button class="preset-btn" data-shift="pilot" type="button">Cargo Pilot · 22:00–06:00</button>
+              <button class="preset-btn" data-shift="dev" type="button">Ops Dev · 23:00–07:30</button>
+            </div>
+
+            <div class="timeline" id="shiftTimeline"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg viewBox="0 0 600 380"><use href="#oh-mark-color" /></svg>
+        <div>
+          <strong>offhour</strong>
+          <div class="mono-label">Circadian Wellness · Portfolio Case Study System</div>
+        </div>
+      </div>
+      <div class="mono-label tabular">Night Shift #070B14 · Deep Hour #0E2A5C · Blue Hour #1E4FB0 · Foil #C3CBD3 · Daylight #ECEFF3</div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close preview">×</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">›</button>
+    <div class="lb-inner">
+      <img id="lbImg" src="" alt="" />
+      <div class="lb-caption">
+        <strong id="lbTitle"></strong>
+        <span id="lbMeta"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

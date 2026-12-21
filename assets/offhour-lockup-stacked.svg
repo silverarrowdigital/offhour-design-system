@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <clipPath id="rightCircle">
+      <circle cx="410" cy="190" r="144"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(180, 26) scale(0.4)">
+    <rect x="0" y="0" width="600" height="380" rx="190" ry="190" fill="#061A4A"/>
+    <circle cx="410" cy="190" r="144" fill="#265CB8"/>
+    <g clip-path="url(#rightCircle)">
+      <circle cx="300" cy="190" r="144" fill="#082460"/>
+    </g>
+    <circle cx="190" cy="190" r="144" fill="#CAD6E6"/>
+    <g clip-path="url(#rightCircle)">
+      <circle cx="190" cy="190" r="144" fill="#496BA8"/>
+    </g>
+  </g>
+  <text x="300" y="294" text-anchor="middle" font-family="'Aeonik', 'Suisse Int\'l', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="112" letter-spacing="-3" fill="#ECEFF3">offhour</text>
+</svg>
