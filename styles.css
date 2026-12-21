@@ -1078,7 +1078,7 @@ input[type="range"] {
   border-radius: var(--radius-lg);
   overflow: hidden;
   background: var(--bg-card);
-  margin-bottom: 28px;
+  margin-bottom: 0;
 }
 .sandbox-stage {
   position: relative;
@@ -1146,6 +1146,7 @@ input[type="range"] {
 .sb-layer-head span { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); }
 
 /* Downloadable Assets Strip */
+.download-block { margin-top: 28px; }
 .download-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
